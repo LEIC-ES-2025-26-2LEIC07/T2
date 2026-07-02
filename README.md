@@ -8,6 +8,7 @@ This Software Development Report, tailored for LEIC-ES-2025-26, provides compreh
 
 It is organised by the following activities: 
 
+* [Pitch](#Pitch)
 * [Development Environment](#Development-Environment)
   * [Prerequisites](#Prerequisites)
   * [Environment Variables](#Environment-Variables)
@@ -48,6 +49,52 @@ Thank you!
 
 [Pedro Meireles](https://github.com/JoaooM26)
 
+
+---
+
+## Pitch
+
+### The Problem
+
+Every day, millions of patients miss doses and struggle to stay on top of their own health routines.
+
+In Portugal alone, **medication non-adherence** causes an estimated **125,000 preventable hospital admissions per year**. The tools available today are fragmented, bureaucratic, and designed for healthcare providers — not for patients.
+
+Imagine being a university student managing a chronic condition while juggling classes, deadlines, and a social life. Your medication schedule lives in a paper prescription. Your reminder app gets killed by your phone's battery manager before it ever fires. And when something goes wrong, there's no way to quickly signal an emergency. There is no single place that brings all of this together for *you*.
+
+---
+
+### Our Solution: ClinicGO
+
+**ClinicGO** is a mobile health companion app that puts patients in control of their own healthcare. Anytime, anywhere.
+
+With ClinicGO you can:
+
+- **Manage your medications** — add, edit, and track every dose with colour-coded schedules and a pill-stock progress bar.
+- **Never miss a dose again** — server-side reminders via Firebase Cloud Messaging (FCM) fire even when the app is closed, solving the reliability problem that kills most reminder apps on modern Android devices.
+- **Visualize your adherence** — a monthly calendar shows at a glance which days were green (all doses taken), orange (partial), or red (missed).
+- **Log symptoms and history** — keep a timestamped symptom record your doctor can actually use.
+- **Emergency alerts** — critical FCM push notifications with an in-app banner overlay, triggered the moment a critical health event is raised.
+
+---
+
+### Our Unique Selling Points
+
+| What makes us different | Why it matters |
+|---|---|
+| **Reminders that actually fire** | Most reminder apps get killed by the phone's battery manager. Ours don't — your dose alert arrives even when the app is closed. |
+| **See your whole month at a glance** | The adherence calendar shows green, orange, or red for every day — so you can instantly spot patterns instead of trying to remember if you took Tuesday's dose. |
+| **A symptom log you can show your doctor** | Instead of saying "I've been feeling off lately," you hand your doctor a timestamped list. Appointments become more useful. |
+| **Emergency alerts when it really matters** | If something goes wrong, a critical notification reaches your registered contacts immediately — no fumbling through contacts in a stressful moment. |
+| **Colour-coded medication schedule** | When you're managing more than one medication, a colour-coded list makes it immediately obvious what you need to take and when. |
+| **Everything in one place** | No paper prescriptions, no PDFs buried in email, no separate reminder apps. One app covers your full daily health routine. |
+
+
+---
+
+So here's our question for you:
+
+> **When was the last time you actually took every single dose of a medication, exactly as prescribed, without missing one?**
 
 ---
 ## Development Environment
@@ -365,8 +412,7 @@ This prototype proves that our Flutter development environment is fully operatio
 Below is an animated snapshot of the functional prototype in action:
 <br>
 <div align="center" justify="center">
-<img src="docs/gifs/ezgif.com-video-to-gif-converter.gif" width="300">                                                                                                               
-
+<img src="docs/gifs/vertical.gif">
 </div>
 
 ## Project management
@@ -611,3 +657,5 @@ ClinicGO's final release delivers a complete medication management companion for
 The final APK is available in the [GitHub Releases](https://github.com/LEIC-ES-2025-26-2LEIC07/T2/releases) page.
 
 **AI Convention:** All AI-generated commits across the project are prefixed `[MISTER AI]`. Full AI usage reports per sprint are available in [`docs/ai_report/`](docs/ai_report/).
+
+
